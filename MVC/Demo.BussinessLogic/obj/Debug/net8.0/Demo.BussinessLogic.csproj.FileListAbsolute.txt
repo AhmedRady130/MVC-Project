@@ -1,0 +1,15 @@
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\Demo.BussinessLogic.csproj.AssemblyReference.cache
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\Demo.BussinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\Demo.BussinessLogic.AssemblyInfoInputs.cache
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\Demo.BussinessLogic.AssemblyInfo.cs
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\Demo.BussinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\bin\Debug\net8.0\Demo.BussinessLogic.deps.json
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\bin\Debug\net8.0\Demo.BussinessLogic.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\bin\Debug\net8.0\Demo.BussinessLogic.pdb
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\bin\Debug\net8.0\Demo.DataAccess.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\bin\Debug\net8.0\Demo.DataAccess.pdb
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\Demo.Bus.2BC7F7D7.Up2Date
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\Demo.BussinessLogic.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\refint\Demo.BussinessLogic.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\Demo.BussinessLogic.pdb
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.BussinessLogic\obj\Debug\net8.0\ref\Demo.BussinessLogic.dll

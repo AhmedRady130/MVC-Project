@@ -1,0 +1,12 @@
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\bin\Debug\net8.0\Demo.DataAccess.deps.json
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\bin\Debug\net8.0\Demo.DataAccess.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\bin\Debug\net8.0\Demo.DataAccess.pdb
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\Demo.DataAccess.csproj.AssemblyReference.cache
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\Demo.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\Demo.DataAccess.AssemblyInfoInputs.cache
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\Demo.DataAccess.AssemblyInfo.cs
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\Demo.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\Demo.DataAccess.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\refint\Demo.DataAccess.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\Demo.DataAccess.pdb
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.DataAccess\obj\Debug\net8.0\ref\Demo.DataAccess.dll

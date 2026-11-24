@@ -1,0 +1,62 @@
+﻿@model IEnumerable<DepartmentDto>
+@using Demo.BussinessLogic.DataTransfer;
+
+<h2>All Departments</h2>
+
+<a asp-action="Create" class="btn btn-primary mb-3">
+    Create Department
+</a>
+
+@if (Model.Any())
+{
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Code</th>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Date Of Creation</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var department in Model)
+            {
+                <tr>
+                    <td>@department.Code</td>
+                    <td>@department.Name</td>
+                    <td>@department.Description</td>
+                    <td>@department.DateOfCreation</td>
+
+                    <td>
+                        <a asp-action="Details"
+                           asp-route-id="@department.DeptId"
+                           class="btn btn-info">
+                            Details
+                        </a>
+
+                        <a asp-action="Edit"
+                           asp-route-id="@department.DeptId"
+                           class="btn btn-success">
+                            Edit
+                        </a>
+
+                        <a asp-action="Delete"
+                           asp-route-id="@department.DeptId"
+                           class="btn btn-danger">
+                            Delete
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <div class="alert alert-info">
+        No Departments Found!
+    </div>
+}
+

@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\demo.presention.csproj.user.backup (5).tmp||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\demo.presention.csproj.user.backup (5).tmp||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\demo.presention.csproj.user.backup (6).tmp||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\demo.presention.csproj.user.backup (6).tmp||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.presention\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{24A08DC6-7948-4B49-9253-CEF85B8DE7C1}|Demo.Presention\\Demo.Presention.csproj|solutionrelative:demo.presention\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FD2524-8F0E-4D41-A732-B460E76E6E79}|Demo.BussinessLogic\\Demo.BussinessLogic.csproj|c:\\users\\arady\\onedrive\\desktop\\depi students\\session25\\demo\\mvc\\demo.bussinesslogic\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1FD2524-8F0E-4D41-A732-B460E76E6E79}|Demo.BussinessLogic\\Demo.BussinessLogic.csproj|solutionrelative:demo.bussinesslogic\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Demo.Presention.csproj.user.Backup (5).tmp",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Demo.Presention.csproj.user.Backup (5).tmp",
+              "RelativeDocumentMoniker": "Demo.Presention\\Demo.Presention.csproj.user.Backup (5).tmp",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Demo.Presention.csproj.user.Backup (5).tmp",
+              "RelativeToolTip": "Demo.Presention\\Demo.Presention.csproj.user.Backup (5).tmp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-24T08:09:18.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Demo.Presention.csproj.user.Backup (6).tmp",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Demo.Presention.csproj.user.Backup (6).tmp",
+              "RelativeDocumentMoniker": "Demo.Presention\\Demo.Presention.csproj.user.Backup (6).tmp",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Demo.Presention.csproj.user.Backup (6).tmp",
+              "RelativeToolTip": "Demo.Presention\\Demo.Presention.csproj.user.Backup (6).tmp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-24T08:09:15.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Demo.Presention\\Views\\Department\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "Demo.Presention\\Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-24T08:06:43.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Demo.Presention\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "Demo.Presention\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-24T08:05:40.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Details.cshtml",
+              "RelativeDocumentMoniker": "Demo.Presention\\Views\\Department\\Details.cshtml",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Details.cshtml",
+              "RelativeToolTip": "Demo.Presention\\Views\\Department\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-24T08:04:10.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "Demo.Presention\\Views\\Department\\Create.cshtml",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "Demo.Presention\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-24T08:01:23.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.BussinessLogic\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Demo.BussinessLogic\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.BussinessLogic\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "Demo.BussinessLogic\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T21:42:01.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo.Presention\\Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "Demo.Presention\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T21:39:58.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Demo.Presention\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Demo.Presention\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T20:37:20.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Program.cs",
+              "RelativeDocumentMoniker": "Demo.Presention\\Program.cs",
+              "ToolTip": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Program.cs",
+              "RelativeToolTip": "Demo.Presention\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAC8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T19:12:07.965Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
