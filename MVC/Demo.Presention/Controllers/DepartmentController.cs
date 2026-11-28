@@ -1,5 +1,5 @@
-﻿using Demo.BussinessLogic.DataTransfer;
-using Demo.BussinessLogic.Services;
+﻿using Demo.BussinessLogic.DataTransfer.DepartmentDtos;
+using Demo.BussinessLogic.Services.Interfaces;
 using Demo.DataAccess.Repostries;
 using Microsoft.AspNetCore.Mvc;
 
@@ -19,6 +19,10 @@ namespace Demo.Presention.Controllers
         //GetAll
         public IActionResult Index()
         {
+            //ViewData["Message"] = "Heloo from ViewData";
+            //ViewBag.Message = "Hello From ViewBag";
+            ViewData["Message"] = new DepartmentDto { Name = "ViewData" };
+            ViewBag.Message= new DepartmentDto { Name = "ViewBag" };
             var Departments = departmentService.GetAllDepartments();
             return View(Departments);
         }
@@ -36,14 +40,19 @@ namespace Demo.Presention.Controllers
         [ValidateAntiForgeryToken]
         public IActionResult Create(CreateDepartmentDto departmentDto)
         {
-            if (ModelState.IsValid)
+            if (ModelState.IsValid)  //server Validtion 
             {
                 int result = departmentService.AddDepartment(departmentDto);
 
-                if (result > 0)
-                {
-                    return RedirectToAction(nameof(Index));
-                }
+                //if (result > 0)
+                //{
+                //    return RedirectToAction(nameof(Index));
+                //}
+                string Message;
+                if (result > 0) Message = " Department Create Succe";
+                else Message = "Department Can't Be Created";
+                TempData["Message"] = Message;
+                return RedirectToAction(nameof(Index));
             }
 
             return View(departmentDto);

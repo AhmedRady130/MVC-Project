@@ -1,5 +1,6 @@
 ﻿@model CreateDepartmentDto
 @using Demo.BussinessLogic.DataTransfer
+@using Demo.BussinessLogic.DataTransfer.DepartmentDtos
 
 <h2 class="mt-4">Create Department</h2>
 
@@ -41,3 +42,11 @@
 
 </form>
 
+
+
+@section Valdition{
+    @* <script src="~/lib/jquery/dist/jquery.min.js"></script> *@
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}  
+@* Request => Backend (Validtion) *@

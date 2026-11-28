@@ -1,0 +1,77 @@
+﻿@using Demo.BussinessLogic.DataTransfer.EmployeeDtos
+@model IEnumerable<EmployeeDto>
+
+
+
+<h2>All Employees</h2>
+
+<a asp-action="Create" class="btn btn-primary mb-3">
+    Create Employee
+</a>
+
+@if (Model.Any())
+{
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>@Html.DisplayNameFor(m => m.Name)</th>
+                <th>@Html.DisplayNameFor(m => m.Age)</th>
+                <th>@Html.DisplayNameFor(m => m.Salary)</th>
+                <th>@Html.DisplayNameFor(m => m.IsActive)</th>
+                <th>@Html.DisplayNameFor(m => m.Email)</th>
+                <th>@Html.DisplayNameFor(m => m.EmpGender)</th>
+                <th>@Html.DisplayNameFor(m => m.EmpType)</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var employee in Model)
+            {
+                <tr>
+                    <td>@employee.Name</td>
+                    <td>@employee.Age</td>
+                    <td>@Html.DisplayFor(m => employee.Salary)</td>
+                    <td>
+                        <i class="fa-solid @(employee.IsActive ? "fa-circle-check text-success" : "fa-circle-xmark text-danger")"></i>
+                    </td>
+                    <td>@employee.Email</td>
+                    <td>@employee.EmpGender</td>
+                    <td>@employee.EmpType</td>
+
+                    <td>
+                        @* @Html.PartialAsync("_ButtonsPartialView" ,department.DeptId) *@
+                        <partial name="~/Views/Shared/_ButtonsPartialView.cshtml" model="employee.Id" />
+                        @* <a asp-action="Details"
+                           asp-route-id="@employee.Id"
+                           class="btn btn-info">
+                            Details
+                        </a>
+
+                        <a asp-action="Edit"
+                           asp-route-id="@employee.Id"
+                           class="btn btn-success">
+                            Edit
+                        </a> *@
+
+                        <form asp-action="Delete"
+                              asp-route-id="@employee.Id"
+                              method="post">
+
+                            <button type="submit" class="btn btn-danger">
+                                Delete
+                            </button>
+
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <div class="alert alert-info">
+        No Employees Found!
+    </div>
+}

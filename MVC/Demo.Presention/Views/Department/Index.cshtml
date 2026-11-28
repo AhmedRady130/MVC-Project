@@ -1,5 +1,25 @@
 ﻿@model IEnumerable<DepartmentDto>
 @using Demo.BussinessLogic.DataTransfer;
+@using Demo.BussinessLogic.DataTransfer.DepartmentDtos
+
+@* <div>
+    @ViewData["Message"]
+    @ViewBag.Message
+</div> *@
+@{
+    // var Dept = ViewData["Message"] as DepartmentDto;
+}
+@* <div>
+@Dept.Name
+@ViewBag.Message.Name
+</div> *@
+
+<div> 
+
+    @TempData["Message"]
+</div>
+
+
 
 <h2>All Departments</h2>
 
@@ -30,7 +50,8 @@
                     <td>@department.DateOfCreation</td>
 
                     <td>
-                        <a asp-action="Details"
+                        <partial name="~/Views/Shared/_ButtonsPartialView.cshtml" model="department.DeptId" />
+                        @* <a asp-action="Details"
                            asp-route-id="@department.DeptId"
                            class="btn btn-info">
                             Details
@@ -40,7 +61,7 @@
                            asp-route-id="@department.DeptId"
                            class="btn btn-success">
                             Edit
-                        </a>
+                        </a> *@
 
                         <a asp-action="Delete"
                            asp-route-id="@department.DeptId"

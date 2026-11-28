@@ -1,6 +1,9 @@
-using Demo.BussinessLogic.Services;
+using Demo.BussinessLogic.Profiles;
+using Demo.BussinessLogic.Services.Classes;
+using Demo.BussinessLogic.Services.Interfaces;
 using Demo.DataAccess.Data.Context;
-using Demo.DataAccess.Repostries;
+using Demo.DataAccess.Repostries.Classes;
+using Demo.DataAccess.Repostries.Interfaces;
 using Microsoft.EntityFrameworkCore;
 
 namespace Demo.Presention
@@ -22,6 +25,9 @@ namespace Demo.Presention
             builder.Services.AddScoped<DepartmentRepoitory>();
             builder.Services.AddScoped<IDepartmentRepoitory,DepartmentRepoitory>();
             builder.Services.AddScoped<IDepartmentService,DepartmentService>();
+            builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
+            builder.Services.AddAutoMapper(M => M.AddProfile(new MappingProfiles()));
+            builder.Services.AddScoped<IEmployeeService, EmployeeService>();
             #endregion
             var app = builder.Build();
             #region Configure
