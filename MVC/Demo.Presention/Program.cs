@@ -2,8 +2,10 @@ using Demo.BussinessLogic.Profiles;
 using Demo.BussinessLogic.Services.Classes;
 using Demo.BussinessLogic.Services.Interfaces;
 using Demo.DataAccess.Data.Context;
+using Demo.DataAccess.Model.IdentityModel;
 using Demo.DataAccess.Repostries.Classes;
 using Demo.DataAccess.Repostries.Interfaces;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 namespace Demo.Presention
@@ -28,6 +30,9 @@ namespace Demo.Presention
             builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
             builder.Services.AddAutoMapper(M => M.AddProfile(new MappingProfiles()));
             builder.Services.AddScoped<IEmployeeService, EmployeeService>();
+            builder.Services.AddIdentity<ApplicationUser,IdentityRole>()
+                .AddEntityFrameworkStores<ApplicationDbContext>().
+                AddDefaultTokenProviders();
             #endregion
             var app = builder.Build();
             #region Configure
@@ -48,7 +53,7 @@ namespace Demo.Presention
 
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Department}/{action=Index}/{id?}"); 
+                pattern: "{controller=Account}/{action=Register}/{id?}"); 
             #endregion
             app.Run();
         }

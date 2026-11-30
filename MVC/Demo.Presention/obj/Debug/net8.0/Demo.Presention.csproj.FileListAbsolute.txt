@@ -153,3 +153,8 @@ C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention
 C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention\bin\Debug\net8.0\Microsoft.Bcl.HashCode.dll
 C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
 C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\arady\OneDrive\Desktop\DEPI Students\Session25\Demo\MVC\Demo.Presention\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll

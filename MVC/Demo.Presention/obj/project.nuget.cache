@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "PGU7iyAro2A=",
+  "dgSpecHash": "tFggTnm7BaU=",
   "success": true,
   "projectFilePath": "C:\\Users\\arady\\OneDrive\\Desktop\\DEPI Students\\Session25\\Demo\\MVC\\Demo.Presention\\Demo.Presention.csproj",
   "expectedPackageFiles": [
@@ -8,6 +8,9 @@
     "C:\\Users\\arady\\.nuget\\packages\\azure.core\\1.41.0\\azure.core.1.41.0.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\azure.identity\\1.12.1\\azure.identity.1.12.1.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
+    "C:\\Users\\arady\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\8.0.34\\microsoft.aspnetcore.cryptography.internal.8.0.34.nupkg.sha512",
+    "C:\\Users\\arady\\.nuget\\packages\\microsoft.aspnetcore.cryptography.keyderivation\\8.0.34\\microsoft.aspnetcore.cryptography.keyderivation.8.0.34.nupkg.sha512",
+    "C:\\Users\\arady\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\8.0.34\\microsoft.aspnetcore.identity.entityframeworkcore.8.0.34.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.bcl.hashcode\\6.0.0\\microsoft.bcl.hashcode.6.0.0.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\3.3.3\\microsoft.codeanalysis.analyzers.3.3.3.nupkg.sha512",
@@ -30,6 +33,8 @@
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.extensions.dependencymodel\\8.0.2\\microsoft.extensions.dependencymodel.8.0.2.nupkg.sha512",
+    "C:\\Users\\arady\\.nuget\\packages\\microsoft.extensions.identity.core\\8.0.34\\microsoft.extensions.identity.core.8.0.34.nupkg.sha512",
+    "C:\\Users\\arady\\.nuget\\packages\\microsoft.extensions.identity.stores\\8.0.34\\microsoft.extensions.identity.stores.8.0.34.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.extensions.logging\\8.0.1\\microsoft.extensions.logging.8.0.1.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
     "C:\\Users\\arady\\.nuget\\packages\\microsoft.extensions.options\\10.0.0\\microsoft.extensions.options.10.0.0.nupkg.sha512",

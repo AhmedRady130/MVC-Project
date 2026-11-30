@@ -1,0 +1,32 @@
+﻿@using Demo.Presention.ViewModel
+@model LoginViewModel
+@{
+	ViewData["Title"] = "Login";
+	Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<div class="main-agileinfo">
+    <div class="agileits-top">
+        <form asp-action="Login" asp-controller="Account" method="post">
+            <div asp-validation-summary="All"></div>
+
+            <input asp-for="Email" placeholder="Email" >
+            <span asp-validation-for="Email"></span>
+            <br />
+            <input asp-for="Password" placeholder="Password">
+            <span asp-validation-for="Password"></span>
+            <br />
+
+            <div class="wthree-text">
+                <label class="anim">
+                    <input asp-for="RememberMe" class="checkbox" >
+                    <span>Keep Me Signed In</span>
+                </label>
+                <div class="clear"> </div>
+            </div>
+            <input type="submit" value="SIGNIN">
+        </form>
+        <p>Don't have an Account? <a asp-action="Register"> Register Now!</a></p>
+        <p> <a asp-action="ForgetPassword"> ForgetPassword</a></p>
+    </div>
+</div>
