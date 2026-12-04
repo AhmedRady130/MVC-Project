@@ -17,4 +17,10 @@
     <ProjectReference Include="..\Demo.BussinessLogic\Demo.BussinessLogic.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="wwwroot\Files\Images\" />
+    <Folder Include="wwwroot\Files\Videos\" />
+    <Folder Include="wwwroot\Files\Pdfs\" />
+  </ItemGroup>
+
 </Project>

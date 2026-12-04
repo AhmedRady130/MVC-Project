@@ -33,6 +33,7 @@ namespace Demo.Presention
             builder.Services.AddIdentity<ApplicationUser,IdentityRole>()
                 .AddEntityFrameworkStores<ApplicationDbContext>().
                 AddDefaultTokenProviders();
+            builder.Services.AddScoped<IAttachmentService, AttachmentService>();
             #endregion
             var app = builder.Build();
             #region Configure

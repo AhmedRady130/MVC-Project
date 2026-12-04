@@ -1,16 +1,23 @@
 ﻿using Demo.BussinessLogic.DataTransfer.EmployeeDtos;
 using Demo.BussinessLogic.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
+using System.Threading.Tasks;
 
 namespace Demo.Presention.Controllers
 {
     public class EmployeeController(IEmployeeService _employeeService, IWebHostEnvironment environment, ILogger<EmployeeController> logger) : Controller
     {
         #region Getall
-        public IActionResult Index()
+        public  IActionResult Index(int page=1)
         {
-            var employees = _employeeService.GetAllEmployees();
-            return View(employees);
+            const int pageSize = 10;
+            var result = _employeeService.GetAllEmployees(page,pageSize);
+            ViewBag.CurrentPage = page;
+            ViewBag.PageSize = pageSize;
+            ViewBag.TotalCount = result.TotalCount;
+
+
+            return View(result.Items);
         }
         #endregion
         #region Create

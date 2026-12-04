@@ -75,3 +75,21 @@ else
         No Employees Found!
     </div>
 }
+
+@{
+    var currentPage = (int)ViewBag.CurrentPage;
+    var pageSize = (int)ViewBag.PageSize;
+    var totalCount = (int)ViewBag.TotalCount;
+    var totalPages = (int)Math.Ceiling((double)totalCount / pageSize);  //100/10=10
+}
+
+
+@if (currentPage > 1)
+{
+    <a asp-action="Index" asp-route-page="@(currentPage-1)"> Prev</a>
+}
+<span>page @currentPage from @totalPages </span>
+@if (currentPage< totalPages)
+{
+    <a asp-action="Index" asp-route-page="@(currentPage+1)"> next</a>
+}
